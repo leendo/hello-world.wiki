@@ -11,7 +11,8 @@ Filtering Log for following phrase:
 
    > DENIED && postfix
 
-Enter and pick the log you want to inspect. If you need to navigate to another directory, make that e.g.
+Enter and pick the log you want to inspect. If you need to navigate to another 
+directory, make that e.g.
 
 Log name, /path/to/logfile or /directory : 
 
@@ -31,6 +32,7 @@ Log name, /path/to/logfile or /directory :
 
    > audit.log
 
-Enter and walk through easily legible selected log entries complete with highlighted search terms in 1 or2 seconds.
-A 'y' prints it to a text file in the configured directory. Hopefully your debugging becomes less of a chore! 
+Enter and walk through easily legible selected log entries complete with highlighted 
+search terms in 1 or2 seconds. A 'y' prints it to a text file in the configured 
+directory. Hopefully your debugging becomes less of a chore! 
 
