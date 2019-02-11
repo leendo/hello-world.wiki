@@ -1,0 +1,36 @@
+Welcome to the logfilter wiki!
+
+logfilter.pl and its configuration file -- a small Perl 5 program for Linux log file analysis. Quickly extract and highlight multiple search terms with AND or OR conjunction onscreen and as a file. To install, edit your path and log-specific initial phrases (unless defaults work for you). Start the program with 'sudo logfilter.pl'. For OR conjunctions, just type the case sensitive search terms. For AND conjunctions, add '&&' between terms. It's fast!
+
+--------------------------------------------------------------
+
+Current log directory : /var/log
+
+
+Filtering Log for following phrase:
+
+   > DENIED && postfix
+
+Enter and pick the log you want to inspect. If you need to navigate to another directory, make that e.g.
+
+Log name, /path/to/logfile or /directory : 
+
+   > /audit
+
+and only then
+
+New directory : /var/log/audit
+.--------------------------------------------------------------------.
+| Log Directory :              /var/log/audit                        |
+|                                                                    |
+| ..,                                                                |
+| audit.log,                                                         |
+`--------------------------------------------------------------------'
+
+Log name, /path/to/logfile or /directory : 
+
+   > audit.log
+
+Enter and walk through easily legible selected log entries complete with highlighted search terms in 1 or2 seconds.
+A 'y' prints it to a text file in the configured directory. Hopefully your debugging becomes less of a chore! 
+
