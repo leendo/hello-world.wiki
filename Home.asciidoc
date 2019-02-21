@@ -36,9 +36,13 @@ Enter and walk through easily legible selected log entries complete with highlig
 search terms within 1 or 2 seconds. A 'y' prints it to a text file in the configured 
 directory. 
 
-You can navigate the file system, too. Enter e.g. '..' to ascend, or '/directory' to drill down. Your current directory contents will show at each step. 
+You can navigate the file system, too. Enter e.g. '..' to ascend, or '/directory' to 
+drill down. Your current directory contents will show at each step. 
 
-To set up, please enter the your main log path, the location of your installation as well that for output files in the section headed '__DATA__' at the bottom. Prior month's log entries may be selected by a '-1' for the MONTHAGO key. Support (NOT 24//!) is available at failures@eclipso.eu .
+To set up, please enter the your main log path, the location of your installation as 
+well that for output files in the section headed '__DATA__' at the bottom. Prior 
+month's log entries may be selected by a '-1' for the MONTHAGO key. Support (NOT 24//!)
+is available at failures@eclipso.eu .
 
 Hopefully your debugging becomes less of a chore. 
 
